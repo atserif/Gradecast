@@ -100,7 +100,7 @@ struct CoursesView: View {
 						}
 					}
 				} header: {
-					Text(calculatorSelection != .stateAssessed ? "Quarter & Exam Grades" : "Quarter & Assessment Grades")
+					Text("Quarter & Exam Grades")
 						.contentTransition(.numericText())
 				}
 				
