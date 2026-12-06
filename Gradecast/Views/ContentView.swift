@@ -12,11 +12,11 @@ struct ContentView: View {
 	
 	var body: some View {
 		TabView(selection: $tabSelection) {
-			Tab("Courses", systemImage: "timeline.selection", value: .courses) {
+			Tab("Courses", systemImage: "book.pages", value: .courses) {
 				CoursesView()
 			}
 			
-			Tab("GPA", systemImage: "sum", value: .gpa) {
+			Tab("GPA", systemImage: "chart.pie", value: .gpa) {
 				GPAView()
 			}
 		}
