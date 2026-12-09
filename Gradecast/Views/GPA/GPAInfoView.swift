@@ -30,6 +30,7 @@ struct GPAInfoView: View {
 						.font(.headline)
 					
 					ForEach(Level.allCases, id: \.self) { level in
+						// TODO: Add a TipKit tip triggered by an info.circle.fill button that informs the user that G/T has been renamed to ADV
 						LabeledContent(level.description, value: "+ \(level.rawValue)")
 							.monospacedDigit()
 					}

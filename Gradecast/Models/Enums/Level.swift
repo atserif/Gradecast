@@ -14,7 +14,7 @@ enum Level: Double, CaseIterable, Codable {
 		switch self {
 		case .regular: "Regular"
 		case .honors: "Honors"
-		case .gtap: "G/T · AP"
+		case .gtap: "ADV ∙ AP"
 		}
 	}
 }
