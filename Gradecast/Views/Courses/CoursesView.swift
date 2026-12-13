@@ -101,7 +101,6 @@ struct CoursesView: View {
 					}
 				} header: {
 					Text("Quarter & Exam Grades")
-						.contentTransition(.numericText())
 				}
 				
 				Section {
