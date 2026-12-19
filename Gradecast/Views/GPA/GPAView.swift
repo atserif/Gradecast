@@ -63,20 +63,6 @@ struct GPAView: View {
 						courseNumber = 0
 					}
 				}
-				// TODO: Explore better solutions for this
-				.onChange(of: focused) { _, newValue in
-					guard let id = newValue else { return }
-
-					Task {
-						await Task.yield()
-
-						guard focused == id else { return }
-
-						withAnimation {
-							proxy.scrollTo(id, anchor: .bottom)
-						}
-					}
-				}
 				// TODO: Implement a better method of disabling selected row highlight when editMode is disabled
 				.onChange(of: selection) {
 					if !editMode.isEditing {
@@ -298,7 +284,6 @@ struct GPAView: View {
 						.presentationRimLight(.visible)
 				}
 				.sensoryFeedback(.selection, trigger: selectionFeedbackTrigger)
-				.safeAreaPadding(.bottom, focused == nil ? 0 : 8)
 				.toolbarVisibility(!editMode.isEditing ? .visible : .hidden, for: .tabBar)
 				.toolbarTitleDisplayMode(.inline)
 				.toolbarRole(.editor)
