@@ -17,7 +17,7 @@ struct GPARow: View {
 	var focused: FocusState<UUID?>.Binding
 	
 	var body: some View {
-		VStack(alignment: .leading) {
+		VStack(alignment: .leading, spacing: 8) {
 			TextField("Course Name", text: $course.name, selection: $textSelection, prompt: Text("Course Name"))
 				// Enables editing when rename button is pressed
 				.allowsHitTesting(!editMode.isEditing && focused.wrappedValue == course.id)
