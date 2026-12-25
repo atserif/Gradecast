@@ -31,7 +31,7 @@ struct GPARow: View {
 				.writingToolsAffordanceVisibility(.hidden)
 			
 			ScrollView(.horizontal) {
-				HStack(spacing: 12) {
+				LazyHStack(spacing: 12) {
 					Menu(course.grade.description, systemImage: "checkmark.circle") {
 						Picker("Grade", selection: $course.grade) {
 							ForEach(Grade.allCases, id: \.self) { grade in
