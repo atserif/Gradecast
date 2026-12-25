@@ -287,7 +287,7 @@ struct GPAView: View {
 				.toolbarVisibility(!editMode.isEditing ? .visible : .hidden, for: .tabBar)
 				.toolbarTitleDisplayMode(.inline)
 				.toolbarRole(.editor)
-				.scrollEdgeEffectStyle(.soft, for: .all)
+				.scrollEdgeEffectStyle(.soft, for: .vertical)
 				// Implements the header glow effect
 				.scrollContentBackground(colorScheme == .dark ? .hidden : .visible)
 				.headerGlow(.accent, isFocused: !(infoSheetPresented || deleteConfirmationPresented), isHiddenOnScroll: !courses.isEmpty)

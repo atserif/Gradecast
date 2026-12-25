@@ -156,7 +156,7 @@ struct CoursesView: View {
 			.contentMargins(.top, 7 + (1 / 3))
 			.toolbarTitleDisplayMode(.inline)
 			.toolbarRole(.editor)
-			.scrollEdgeEffectStyle(.soft, for: .all)
+			.scrollEdgeEffectStyle(.soft, for: .vertical)
 			// Implements the header glow effect
 			.scrollContentBackground(colorScheme == .dark ? .hidden : .visible)
 			.headerGlow(.accent, isFocused: !infoSheetPresented)
