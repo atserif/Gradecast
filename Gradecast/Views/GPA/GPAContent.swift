@@ -35,7 +35,7 @@ struct GPAContent: View {
 			ForEach($courses, editActions: .move) { course in
 				GPARow(textSelection: $textSelection, course: course, editMode: editMode, focused: focused)
 					// Prevents horizontal ScrollView from clipping when scrolled
-					.listRowInsets(EdgeInsets(top: 16, leading: 0, bottom: 16, trailing: 0))
+					.listRowInsets(EdgeInsets(top: 16, leading: 0, bottom: 0, trailing: 0))
 					.alignmentGuide(.listRowSeparatorLeading) { _ in 16 }
 					.swipeActions {
 						Button("Delete", systemImage: "trash", role: .destructive) {
